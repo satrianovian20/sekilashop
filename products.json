@@ -1,0 +1,36 @@
+[
+  {
+    "id": "PROD-001",
+    "nama_produk": "ChatCPP Microsoft SAPI TTS Manager Windows x64",
+    "summary": "ChatCPP Microsoft SAPI TTS Manager is a utility designed to manage Windows Text-to-Speech voices, especially Microsoft OneCore voices, so they can be used by applications that rely on SAPI (Speech API).",
+    "deskripsi_produk": "<b>Kelola, ekspor, dan aktifkan suara TTS Windows dengan mudah</b><br><br>ChatCPP Microsoft SAPI TTS Manager adalah alat bantu untuk mengelola voice Text-to-Speech (TTS) Windows, khususnya voice Microsoft OneCore, agar bisa digunakan secara luas oleh aplikasi berbasis SAPI (Speech API).<br><br>Banyak voice bawaan Windows modern sebenarnya sudah terpasang, tetapi tidak langsung muncul di aplikasi SAPI klasik. Tool ini hadir untuk menjembatani masalah tersebut dengan proses yang aman, terstruktur, dan bisa dilakukan secara offline.<br><br><b>Apa yang bisa dilakukan?</b><ul><li>Menampilkan daftar voice SAPI yang sudah terpasang di sistem</li><li>Mengekspor voice OneCore menjadi file konfigurasi</li><li>Mengonversi konfigurasi OneCore agar kompatibel dengan SAPI</li><li>Menginstal voice hasil konversi agar bisa digunakan oleh aplikasi TTS lama maupun baru</li></ul><b>Cara Kerja Singkat</b><br>Alat ini bekerja dengan membaca voice TTS yang tersedia di Windows, lalu menyiapkan konfigurasi yang sesuai agar voice tersebut dapat dikenali oleh sistem SAPI.<br>Semua alur penggunaan, opsi, dan penjelasan teknis sudah tersedia langsung di menu bantuan (--help), sehingga pengguna tidak perlu membaca dokumentasi terpisah.<br><br>⚠️ <b>Catatan:</b><br>Proses instalasi voice ke sistem Windows membutuhkan hak Administrator, karena melibatkan perubahan konfigurasi sistem.<br><br><b>Cocok untuk siapa?</b><ul><li>Pengembang aplikasi TTS</li><li>Pembuat tool AI / asisten suara</li><li>Pengguna Windows yang ingin memaksimalkan voice bawaan sistem</li><li>Pengguna ChatCPP Multi Engine Worker</li></ul>Dengan ChatCPP Microsoft SAPI TTS Manager, pengelolaan voice TTS Windows menjadi lebih rapi, konsisten, dan mudah dikontrol.",
+    "link_gambar": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKNyGEBZid6rNomixwirr8abqNYDMEYD_hB_VXal0V9GpyrNHxb5x5Jo7ouWRWKrI4UZRhdOqhStcjBw6XrcDaouSjNSydsKvUEnXVIn4QSxvKBWhIk1BxMBetzj0x_ksoZh74TfWrk1cswNzKIHK0-o9C0F5O2_1QYFOWhqohozQcbvllrKKXhIdbozZY/s983/Screenshot%202026-08-15%20091142.png",
+    "link_screenshot": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRfsDLbmsEqzC5FZSMLOYp3piDG0wKOi380P6MGwvjDHgthGBtUN5ZLNBJpeMJOXGcQIkRv0bhmtDhmZRN8Wyh7LMf8shk1K_E8cVLCO-kQIEqL5tyoAhWfHjuXNF2id1S1gcq-OmmF2KeMLVW4jynmH6y6xssKvBW3BTacYzf4Qzg3_fk6ZTN5fq_mSvA/s1118/Screenshot%202026-08-14%20132400.png",
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz5ACr9R5Qx4kscYVclxzIbpwkZjMpOs0axSfxN_pcOZ-Plkm1QSNFYmj8kAKrSDlYdgF1hwUww9qLMsZiv8HjriDtDCvrWitoiue0HosBadUhkVw8AT6X5ZU4v7vFLeFfegeF60kTFyDBIK6DAxOf1dgXgaEygelAA3pkcwUeq6DdFbKI5UIJQ3ujOSTG/s1117/Screenshot%202026-08-14%20175157.png"
+    ],
+    "link_video_demo": "",
+    "link_gdrive": "https://drive.google.com/file/d/1YQr-m55cuE3-w6hnVYQaUEgSblsTawNs/view?usp=sharing",
+    "mata_uang": "USD",
+    "harga_normal": 49.00,
+    "harga_diskon": 24.99,
+    "kode_diskon_paypal": "SAPITTSWINX64"
+  },
+  {
+    "id": "PROD-002",
+    "nama_produk": "ChatCPP Microsoft SAPI TTS Manager Windows x86",
+    "summary": "ChatCPP Microsoft SAPI TTS Manager is a utility designed to manage Windows Text-to-Speech voices, especially Microsoft OneCore voices, so they can be used by applications that rely on SAPI (Speech API).",
+    "deskripsi_produk": "<b>Kelola, ekspor, dan aktifkan suara TTS Windows dengan mudah</b><br><br>ChatCPP Microsoft SAPI TTS Manager adalah alat bantu untuk mengelola voice Text-to-Speech (TTS) Windows, khususnya voice Microsoft OneCore, agar bisa digunakan secara luas oleh aplikasi berbasis SAPI (Speech API).<br><br>Banyak voice bawaan Windows modern sebenarnya sudah terpasang, tetapi tidak langsung muncul di aplikasi SAPI klasik. Tool ini hadir untuk menjembatani masalah tersebut dengan proses yang aman, terstruktur, dan bisa dilakukan secara offline.<br><br><b>Apa yang bisa dilakukan?</b><ul><li>Menampilkan daftar voice SAPI yang sudah terpasang di sistem</li><li>Mengekspor voice OneCore menjadi file konfigurasi</li><li>Mengonversi konfigurasi OneCore agar kompatibel dengan SAPI</li><li>Menginstal voice hasil konversi agar bisa digunakan oleh aplikasi TTS lama maupun baru</li></ul><b>Cara Kerja Singkat</b><br>Alat ini bekerja dengan membaca voice TTS yang tersedia di Windows, lalu menyiapkan konfigurasi yang sesuai agar voice tersebut dapat dikenali oleh sistem SAPI.<br>Semua alur penggunaan, opsi, dan penjelasan teknis sudah tersedia langsung di menu bantuan (--help), sehingga pengguna tidak perlu membaca dokumentasi terpisah.<br><br>⚠️ <b>Catatan:</b><br>Proses instalasi voice ke sistem Windows membutuhkan hak Administrator, karena melibatkan perubahan konfigurasi sistem.<br><br><b>Cocok untuk siapa?</b><ul><li>Pengembang aplikasi TTS</li><li>Pembuat tool AI / asisten suara</li><li>Pengguna Windows yang ingin memaksimalkan voice bawaan sistem</li><li>Pengguna ChatCPP Multi Engine Worker</li></ul>Dengan ChatCPP Microsoft SAPI TTS Manager, pengelolaan voice TTS Windows menjadi lebih rapi, konsisten, dan mudah dikontrol.",
+    "link_gambar": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKNyGEBZid6rNomixwirr8abqNYDMEYD_hB_VXal0V9GpyrNHxb5x5Jo7ouWRWKrI4UZRhdOqhStcjBw6XrcDaouSjNSydsKvUEnXVIn4QSxvKBWhIk1BxMBetzj0x_ksoZh74TfWrk1cswNzKIHK0-o9C0F5O2_1QYFOWhqohozQcbvllrKKXhIdbozZY/s983/Screenshot%202026-08-15%20091142.png",
+    "link_screenshot": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRfsDLbmsEqzC5FZSMLOYp3piDG0wKOi380P6MGwvjDHgthGBtUN5ZLNBJpeMJOXGcQIkRv0bhmtDhmZRN8Wyh7LMf8shk1K_E8cVLCO-kQIEqL5tyoAhWfHjuXNF2id1S1gcq-OmmF2KeMLVW4jynmH6y6xssKvBW3BTacYzf4Qzg3_fk6ZTN5fq_mSvA/s1118/Screenshot%202026-08-14%20132400.png",
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz5ACr9R5Qx4kscYVclxzIbpwkZjMpOs0axSfxN_pcOZ-Plkm1QSNFYmj8kAKrSDlYdgF1hwUww9qLMsZiv8HjriDtDCvrWitoiue0HosBadUhkVw8AT6X5ZU4v7vFLeFfegeF60kTFyDBIK6DAxOf1dgXgaEygelAA3pkcwUeq6DdFbKI5UIJQ3ujOSTG/s1117/Screenshot%202026-08-14%20175157.png"
+    ],
+    "link_video_demo": "",
+    "link_gdrive": "https://drive.google.com/file/d/1VZaO5r1_o2j2s4OHLC7ig3x_TNMYcwv_/view?usp=sharing",
+    "mata_uang": "USD",
+    "harga_normal": 49.00,
+    "harga_diskon": 24.99,
+    "kode_diskon_paypal": "SAPITTSWINX86"
+  }
+]
