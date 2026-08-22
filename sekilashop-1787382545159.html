@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sekilashop - SaaS Store</title>
+  
+  <!-- Verifikasi Google Webmaster -->
+  <meta name="google-site-verification" content="W2StuZzaZdvkLSATssBcUYf_ZWHpqg9EC36-R0MvG5Q" />
+
+  <style>
+    /* CSS Bersih Murni */
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #fff; }
+    #saas-container { width: 100%; height: 100vh; border: none; display: flex; align-items: center; justify-content: center;}
+  </style>
+</head>
+<body>
+
+  <!-- Wadah Pesan Loading -->
+  <div id="saas-container">
+    <h3 id="status-text" style="text-align:center; padding:20px; font-family:sans-serif;">
+      Mencari Server Kosong...
+    </h3>
+  </div>
+
+  <script>
+    // 1. Array Worker Cloudflare Kamu
+    const WORKERS = [
+      "https://sekilashop.sekilashop.workers.dev"
+      // Tambahin Worker cadangan di bawah sini kalau ada, pisahkan dengan koma
+    ];
+
+    // 2. Fungsi Pengecek Kuota & Otomatis Redirect
+    async function checkAndRedirect() {
+      const statusText = document.getElementById('status-text');
+
+      for (let i = 0; i < WORKERS.length; i++) {
+        try {
+          const targetUrl = WORKERS[i];
+          console.log("Cek kuota Worker ke-" + (i+1) + " :", targetUrl);
+
+          // Ping ke Worker Cloudflare
+          const response = await fetch(targetUrl);
+
+          if (response.ok) {
+            console.log("Worker aman! Redirecting...");
+            statusText.innerHTML = "Server Ditemukan. Mengalihkan ke Toko... 🚀";
+            
+            // Redirect langsung ke URL Worker
+            window.location.replace(targetUrl);
+            return;
+          } else {
+            throw new Error("HTTP " + response.status + " (Limit/Error)");
+          }
+
+        } catch (err) {
+          console.warn("Worker ke-" + (i+1) + " kehabisan request/limit. Coba selanjutnya...", err);
+        }
+      }
+
+      // Kalau semua Worker mati / 100rb limit
+      statusText.innerHTML = "Server Sedang Maintenance atau Penuh. Coba Lagi Nanti. 😭";
+    }
+
+    // Eksekusi jalan
+    checkAndRedirect();
+  </script>
+</body>
+</html>
